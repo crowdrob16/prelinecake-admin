@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#f5e9dc"/>
+  <circle cx="200" cy="135" r="56" fill="#e6cbb3"/>
+  <path d="M150 150 h100 v38 a10 10 0 0 1 -10 10 h-80 a10 10 0 0 1 -10 -10 z" fill="#b85c38"/>
+  <path d="M150 150 q25 14 50 0 t50 0 v-12 h-100 z" fill="#fff7ef"/>
+  <circle cx="200" cy="118" r="9" fill="#c94a4a"/>
+  <text x="200" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#6b564a">pralinecakes</text>
+</svg>
